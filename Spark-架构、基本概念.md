@@ -4,3 +4,4 @@
 其次，找到了一篇[spark性能优化指南](https://tech.meituan.com/spark-tuning-basic.html)：先从编程角度优化原则，然后介绍了spark job运行原理，最后介绍了资源参数调优
 
 然后，查看spark官网提供的[监控指南](https://spark.apache.org/docs/latest/monitoring.html)
+[Spark单机配置](https://spark.apache.org/docs/latest/spark-standalone.html#Executors Scheduling)
